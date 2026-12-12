@@ -3,6 +3,7 @@ from pathlib import Path
 import pandas as pd
 
 
+
 DB_PATH = Path(__file__).parent.parent / "DATA" / "app.db"
 
 def connect_db():
