@@ -27,6 +27,16 @@ def register_user(conn, username, password):
       if len(password) < 8:
             return False, "Password must be at least 8 characters long."
 
+      cursor = conn.cursor()
+
+      cursor.execute(
+       "SELECT * FROM users WHERE LOWER(username) = LOWER(?)",
+    (username,)
+      )
+
+      if cursor.fetchone():
+            return False, "Username already exists."
+
       add_user_to_db(conn, username, password) # add the user to the database
       return True, "User registered successfully."
 

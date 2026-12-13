@@ -2,8 +2,6 @@
 pages/2_Dashboard.py - Week 11: numbers and charts about the data.
 """
 
-"""Question: Where is the place with the highest magnitude in the selected data?"""
-
 import streamlit as st
 
 from app_model.db import connect_db
@@ -45,6 +43,11 @@ if df.empty:
     st.warning("No rows match these filters.")
     st.stop()
 
+if "Select all" not in chosen:
+
+    df = df[df[category].isin(chosen)]
+
+
 # headline numbers
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Records", len(df)) 
@@ -52,11 +55,6 @@ c2.metric(f"Average {value}", round(df[value].mean(), 2))
 c3.metric(f"Highest {value}", df[value].max())
 c4.metric(f"Lowest {value}", df[value].min())
 
-# Question: Where is the place with the highest magnitude in the selected data?
-
-st.subheader("Where is the place with highest magnitude in the selected data?")
-highest_mag = df[df['mag'] == df['mag'].max()]
-st.write(highest_mag[['place', 'mag']])
 
 # charts
 left, right = st.columns(2)
@@ -65,7 +63,28 @@ left.bar_chart(df[category].value_counts())
 right.subheader(f"Average {value} per {category}")
 right.bar_chart(df.groupby(category)[value].mean())
 
-st.subheader(f"Every record: {value}")
-st.line_chart(df[value].reset_index(drop=True))
+
+st.subheader(f"Range of {value} by {category}")
+
+min_val, max_val = st.slider(
+    f"Select {value} range",
+    min_value=float(df[value].min()),
+    max_value=float(df[value].max()),
+    value=(
+        float(df[value].min()),
+        float(df[value].max())
+    )
+)
+
+filtered_df = df[
+    (df[value] >= min_val) &
+    (df[value] <= max_val)
+]
+
+st.write(f"{len(filtered_df)} records found")
+
+st.dataframe(filtered_df[[category, value]])
+
+
 
 

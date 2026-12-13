@@ -6,9 +6,11 @@ import pandas as pd
 
 DB_PATH = Path(__file__).parent.parent / "DATA" / "app.db"
 
-def connect_db():
+def connect_db(db_path=None):
     """Connect to the SQLite database. Returns a connection object."""
-    conn = sqlite3.connect(DB_PATH)
+    if db_path is None:
+        db_path = DB_PATH
+    conn = sqlite3.connect(db_path)
     return conn
 
 

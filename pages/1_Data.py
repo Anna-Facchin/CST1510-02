@@ -34,3 +34,4 @@ chosen = st.slider("mag range", low, high, (low, high))
 df = df[df["mag"].between(*chosen)]
 st.write(f"Records with magnitude between {chosen[0]} and {chosen[1]}:")
 st.dataframe(df)
+

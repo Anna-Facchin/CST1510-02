@@ -5,13 +5,13 @@ from app_model.schema import create_users_table
 from app_model.session import init_session, log_in, log_out
 from app_model.users import get_user_by_username, login_user, register_user
 
-st.set_page_config(page_title="CST1510 Data App", layout="wide")
+st.set_page_config(page_title="Earthquake Data App", layout="wide")
 init_session()
 
 conn = connect_db()
 create_users_table(conn)
 
-st.title("CST1510 Data App")
+st.title("Earthquake Data App")
 
 if st.session_state["logged_in"]:
     st.success(f"You are logged in as {st.session_state['username']}.")
