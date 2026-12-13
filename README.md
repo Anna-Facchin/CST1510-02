@@ -3,9 +3,9 @@
 # Earthquake Data App
 
 **An application designed to assist researchers in managing, analysing and visualising earthquake data from around the whorld.**
+[![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-![alt text](image-1.png)
-![alt text](image-2.png)
 </div>
 
 ## About
@@ -65,8 +65,7 @@ AI_API_KEY = "your-key-here"
 4. Use the **Manage** page to add, edit or delete records.
 5. Open the **Chat AI** page to ask questions about the earthquake data using AI assistant.
 
-<![alt text](image-4.png)>
- <![alt text](image-5.png)>
+<![Login](image-4.png)> <![Ask AI](image-5.png)>
 
 ## Project Structure
 CST1510-02/
