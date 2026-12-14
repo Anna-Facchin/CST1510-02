@@ -86,7 +86,6 @@ CST1510-02/
 │   ├── session.py             # Session and login management
 │   └── ai.py                  # AI integration functions
 ├── DATA/
-│   ├── app.db                 # SQLite database
 │   └── raw.csv                # Earthquake dataset
 ├── fetch_data.py              # Download earthquake data from USGS
 ├── load_data.py               # Load data into SQLite
