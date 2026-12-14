@@ -65,7 +65,7 @@ AI_API_KEY = "your-key-here"
 4. Use the **Manage** page to add, edit or delete records.
 5. Open the **Chat AI** page to ask questions about the earthquake data using AI assistant.
 
-[![Login](image-4.png)](C:\Users\graci\Documentos\MDX\CST1510-02\image-4.png)
+[![Login](image-4.png)](CST1510-02|image-4.png)
 [![Ask AI](image-5.png)](C:\Users\graci\Documentos\MDX\CST1510-02\image-5.png)
 
 ```text
