@@ -68,6 +68,7 @@ AI_API_KEY = "your-key-here"
 [![Login](image-4.png)](C:\Users\graci\Documentos\MDX\CST1510-02\image-4.png)
 [![Ask AI](image-5.png)](C:\Users\graci\Documentos\MDX\CST1510-02\image-5.png)
 
+```text
 ## Project Structure
 CST1510-02/
 ├── main.py                    # Streamlit entry point
@@ -93,7 +94,7 @@ CST1510-02/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
-
+```
 
 ## Security
 
