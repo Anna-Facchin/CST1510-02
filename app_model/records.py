@@ -14,7 +14,7 @@ def load_csv(conn, csv_path=PATH):
 
 def get_data_as_dataframe(conn):
     """Retrieve all data from the EARTHQUAKE table as a pandas Dataframe."""
-    query = "SELECT rowid AS record_id, * FROM EARTHQUAKE"
+    query = "SELECT rowid AS record_id, * FROM EARTHQUAKE" # changed the row id to record id
     df = pd.read_sql_query(query, conn)
     return df 
 

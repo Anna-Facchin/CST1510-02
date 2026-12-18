@@ -1,7 +1,7 @@
 """ 
 main script to load data and display records.
 """
-
+# Load the data into SQLIte
 from app_model.db import connect_db
 from app_model.users import register_user, login_user
 from app_model.records import load_csv, get_data_as_dataframe

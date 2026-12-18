@@ -6,6 +6,8 @@
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
+<video controls src="Earthquake Data App.mp4" title="Title"></video>
+
 ![Dashboard_top](image-3-1.png)
 
 
@@ -81,8 +83,10 @@ CST1510-02/
 │   ├── 3_Manage.py            # Add, edit and delete records
 │   └── 4_Ask_AI.py            # AI-powered chat assistant
 ├── app_model/
+│   ├── __init__.py            # Identifies a folder as a Python package
 │   ├── db.py                  # Database connection functions
 │   ├── users.py               # User registration and authentication
+|   ├── schema.py              # Define the creation of the user's table
 │   ├── records.py             # Earthquake record operations
 │   ├── session.py             # Session and login management
 │   └── ai.py                  # AI integration functions
